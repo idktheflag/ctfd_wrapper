@@ -155,7 +155,7 @@
         </div>
         <div class="auth-footer">
           <p style="margin: 0">
-            Don't have an account? <a href="./register.html" class="form-link">Register here</a>
+            Don't have an account? <a href="https://ctfd.idktheflag.sh/register" class="form-link">Register here</a>
           </p>
         </div>
       </div>
@@ -236,8 +236,11 @@
 
         const resHtml = await res.text();
         const resDoc = new DOMParser().parseFromString(resHtml, "text/html");
-        const alertEl = resDoc.querySelector(".alert, .alert-danger, [role='alert']");
-        if (alertEl) {
+        const dangerAlerts = Array.from(resDoc.querySelectorAll(".alert-danger"));
+        const alerts = dangerAlerts.length
+          ? dangerAlerts
+          : Array.from(resDoc.querySelectorAll(".alert, [role='alert']"));
+        if (alerts.length) {
           errorEl.replaceChildren();
           const appendNodes = (node) => {
             for (const child of node.childNodes) {
@@ -267,7 +270,10 @@
               }
             }
           };
-          appendNodes(alertEl);
+          alerts.forEach((alertEl, idx) => {
+            if (idx > 0) errorEl.appendChild(document.createElement("br"));
+            appendNodes(alertEl);
+          });
           if (errorEl.textContent.trim()) {
             errorEl.style.display = "block";
             return;
