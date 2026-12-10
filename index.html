@@ -72,6 +72,16 @@
           </button>
 
           <div class="nav-actions">
+            <a class="btn btn-outline nav-btn" href="https://ctfd.idktheflag.sh/logout" data-logout-btn
+              style="display: none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                <polyline points="16 17 21 12 16 7" />
+                <line x1="21" x2="9" y1="12" y2="12" />
+              </svg>
+              <span>Log out</span>
+            </a>
             <a class="btn btn-outline nav-btn" href="https://idktheflag.sh">
               <span>Visit our website</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -115,6 +125,16 @@
             <span>Challenges</span>
           </a>
           <div class="mobile-actions">
+            <a class="btn btn-outline nav-btn" href="https://ctfd.idktheflag.sh/logout" data-logout-btn
+              style="display: none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                <polyline points="16 17 21 12 16 7" />
+                <line x1="21" x2="9" y1="12" y2="12" />
+              </svg>
+              <span>Log out</span>
+            </a>
             <a class="btn btn-outline nav-btn" href="https://idktheflag.sh">
               <span>Visit our website</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -294,6 +314,9 @@
         const doc = new DOMParser().parseFromString(html, "text/html");
         if (doc.querySelector('a[href="/logout"], a[href$="/logout"]')) {
           heroActions.innerHTML = '<a class="btn btn-primary" href="./challenges.html">Go to challenges</a>';
+          document.querySelectorAll("[data-logout-btn]").forEach((el) => {
+            el.style.display = "inline-flex";
+          });
         }
       } catch {
         // Keep default Register / Log in buttons if auth check fails
