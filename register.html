@@ -212,7 +212,7 @@
         const nonce = doc.querySelector('input[name="nonce"]')?.value;
         if (!nonce) throw new Error("Could not initialize registration session.");
 
-        const body = new FormData();
+        const body = new URLSearchParams();
         body.set("name", document.getElementById("username").value.trim());
         body.set("email", document.getElementById("email").value.trim());
         body.set("password", document.getElementById("password").value);

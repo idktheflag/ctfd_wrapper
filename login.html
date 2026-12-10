@@ -203,7 +203,7 @@
         const nonce = doc.querySelector('input[name="nonce"]')?.value;
         if (!nonce) throw new Error("Could not initialize login session.");
 
-        const body = new FormData();
+        const body = new URLSearchParams();
         body.set("name", document.getElementById("name").value.trim());
         body.set("password", document.getElementById("password").value);
         body.set("nonce", nonce);
