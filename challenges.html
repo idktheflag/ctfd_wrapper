@@ -136,7 +136,6 @@
             <h1 class="challenges-title">Challenges</h1>
             <p class="challenges-subtitle">Browse the event challenge board.</p>
           </div>
-          <a class="btn btn-outline" href="https://ctfd.idktheflag.sh/challenges">Open in CTFd</a>
         </div>
 
         <div id="challenges-root">
@@ -144,6 +143,8 @@
         </div>
       </main>
     </div>
+
+    <a class="btn btn-outline open-ctfd-btn" href="https://ctfd.idktheflag.sh/challenges">Open in CTFd</a>
   </div>
 
   <script>
@@ -167,13 +168,25 @@
       if (!root) return;
       root.innerHTML = '<p class="teams-status">Loading challenges…</p>';
       try {
-        const res = await fetch(`${CTFD_BASE}/api/v1/challenges`, { credentials: "include" });
-        if (res.status === 401 || res.status === 403 || res.url.includes("/login")) {
+        const res = await fetch(`${CTFD_BASE}/api/v1/challenges`, {
+          credentials: "include",
+          redirect: "manual",
+        });
+        if (
+          res.type === "opaqueredirect" ||
+          res.status === 401 ||
+          res.status === 403 ||
+          res.url.includes("/login")
+        ) {
           window.location.replace(`${CTFD_BASE}/login`);
           return;
         }
         if (!res.ok) throw new Error("Could not load challenges.");
         const payload = await res.json();
+        if (payload?.success === false) {
+          window.location.replace(`${CTFD_BASE}/login`);
+          return;
+        }
         const items = Array.isArray(payload?.data) ? payload.data : [];
 
         if (items.length === 0) {
