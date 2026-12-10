@@ -126,6 +126,7 @@ a {
   display: none;
   align-items: center;
   gap: 0.5rem;
+  margin-right: max(1rem, calc((100% - 62rem) / 2));
 }
 
 .nav-link {
@@ -490,13 +491,17 @@ a {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-evenly;
-  gap: 1.5rem;
+  justify-content: center;
+  gap: 2.5rem;
 }
 
 .sponsor-logo {
   height: 2rem;
   width: auto;
   object-fit: contain;
+}
+
+.sponsor-logo-invert {
+  filter: invert(1);
 }
 
