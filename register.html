@@ -192,8 +192,11 @@
 
     (async function redirectIfLoggedIn() {
       try {
-        const res = await fetch(`${CTFD_BASE}/register`, { credentials: "include", redirect: "manual" });
-        if (res.type === "opaqueredirect" || (res.ok && !res.url.includes("/register"))) {
+        const res = await fetch(`${CTFD_BASE}/teams`, { credentials: "include" });
+        if (!res.ok) return;
+        const html = await res.text();
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        if (doc.querySelector('a[href="/logout"], a[href$="/logout"]')) {
           window.location.replace("./challenges.html");
         }
       } catch {

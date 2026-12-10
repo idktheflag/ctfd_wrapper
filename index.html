@@ -286,11 +286,13 @@
       const heroActions = document.getElementById("hero-actions");
       if (!heroActions) return;
       try {
-        const res = await fetch("https://ctfd.idktheflag.sh/login", {
+        const res = await fetch("https://ctfd.idktheflag.sh/teams", {
           credentials: "include",
-          redirect: "manual",
         });
-        if (res.type === "opaqueredirect" || (res.ok && !res.url.includes("/login"))) {
+        if (!res.ok) return;
+        const html = await res.text();
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        if (doc.querySelector('a[href="/logout"], a[href$="/logout"]')) {
           heroActions.innerHTML = '<a class="btn btn-primary" href="./challenges.html">Go to challenges</a>';
         }
       } catch {
