@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./branding/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="description" content="idktheCTF — create a team" />
+  <title>Create Team — idktheCTF</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="page-shell">
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar-row">
+          <div class="navbar-left">
+            <a class="brand-link" href="./">
+              <img src="./branding/web-app-manifest-192x192.png" alt="" class="brand-logo" />
+              <span><span class="text-primary">idk</span>theCTF</span>
+            </a>
+
+            <div class="nav-links">
+              <a class="nav-link" href="./teams.html">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                <span>Teams</span>
+              </a>
+              <a class="nav-link" href="./scoreboard.html">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+                <span>Leaderboard</span>
+              </a>
+              <a class="nav-link" href="./challenges.html">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+                  <line x1="4" x2="4" y1="22" y2="15" />
+                </svg>
+                <span>Challenges</span>
+              </a>
+            </div>
+          </div>
+
+          <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+            aria-controls="mobile-nav" id="menu-toggle-btn">
+            <svg id="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg id="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+
+          <div class="nav-actions">
+            <a class="btn btn-outline nav-btn" href="https://ctfd.idktheflag.sh/logout" data-logout-btn
+              style="display: none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                <polyline points="16 17 21 12 16 7" />
+                <line x1="21" x2="9" y1="12" y2="12" />
+              </svg>
+              <span>Log out</span>
+            </a>
+            <a class="btn btn-outline nav-btn" href="https://idktheflag.sh">
+              <span>Visit our website</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="mobile-menu" id="mobile-nav">
+          <a class="nav-link" href="./teams.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span>Teams</span>
+          </a>
+          <a class="nav-link" href="./scoreboard.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
+            <span>Leaderboard</span>
+          </a>
+          <a class="nav-link" href="./challenges.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+              <line x1="4" x2="4" y1="22" y2="15" />
+            </svg>
+            <span>Challenges</span>
+          </a>
+          <div class="mobile-actions">
+            <a class="btn btn-outline nav-btn" href="https://ctfd.idktheflag.sh/logout" data-logout-btn
+              style="display: none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                <polyline points="16 17 21 12 16 7" />
+                <line x1="21" x2="9" y1="12" y2="12" />
+              </svg>
+              <span>Log out</span>
+            </a>
+            <a class="btn btn-outline nav-btn" href="https://idktheflag.sh">
+              <span>Visit our website</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container content-wrap">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1 class="auth-title">Create a team</h1>
+          <p class="auth-desc">Create a one-person team if you are playing solo, or invite teammates.</p>
+        </div>
+        <div class="auth-body">
+          <form id="create-form" class="auth-form">
+            <div class="form-field">
+              <label for="team-name" class="form-label">Team Name</label>
+              <input id="team-name" name="name" type="text" maxlength="128" class="form-input"
+                placeholder="Enter team name" required />
+            </div>
+            <div class="form-field">
+              <label for="team-password" class="form-label">Team Password</label>
+              <input id="team-password" name="password" type="password" class="form-input"
+                placeholder="Enter team password" required />
+            </div>
+            <p id="create-error" class="form-error" role="alert" style="display: none"></p>
+            <button id="create-submit" type="submit" class="btn btn-primary btn-full">Create team</button>
+          </form>
+        </div>
+        <div class="auth-footer">
+          <p style="margin: 0">
+            Already have a team invite? <a href="./join" class="form-link">Join a team</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById("menu-toggle-btn");
+    const mobileNav = document.getElementById("mobile-nav");
+    const iconOpen = document.getElementById("menu-icon-open");
+    const iconClose = document.getElementById("menu-icon-close");
+    if (toggleBtn && mobileNav && iconOpen && iconClose) {
+      toggleBtn.addEventListener("click", () => {
+        const isOpen = mobileNav.classList.toggle("is-open");
+        toggleBtn.setAttribute("aria-expanded", String(isOpen));
+        iconOpen.style.display = isOpen ? "none" : "block";
+        iconClose.style.display = isOpen ? "block" : "none";
+      });
+    }
+
+    const CTFD_BASE = "https://ctfd.idktheflag.sh";
+    const form = document.getElementById("create-form");
+    const errorEl = document.getElementById("create-error");
+    const submitBtn = document.getElementById("create-submit");
+
+    function setError(msg) {
+      if (!errorEl) return;
+      errorEl.textContent = msg;
+      errorEl.style.display = msg ? "block" : "none";
+    }
+
+    (async function init() {
+      try {
+        const authRes = await fetch(`${CTFD_BASE}/teams`, { credentials: "include" });
+        if (!authRes.ok) return;
+        const authHtml = await authRes.text();
+        const authDoc = new DOMParser().parseFromString(authHtml, "text/html");
+        if (!authDoc.querySelector('a[href="/logout"], a[href$="/logout"]')) {
+          window.location.replace("./login.html");
+          return;
+        }
+        document.querySelectorAll("[data-logout-btn]").forEach((el) => {
+          el.style.display = "inline-flex";
+        });
+      } catch {
+        // Ignore if auth check fails
+      }
+    })();
+
+    async function fetchCreateForm() {
+      for (const path of ["/teams/create", "/teams/new"]) {
+        const res = await fetch(`${CTFD_BASE}${path}`, { credentials: "include", redirect: "manual" });
+        if (res.type === "opaqueredirect") {
+          window.location.replace("./team");
+          return null;
+        }
+        if (res.ok) {
+          return { path, html: await res.text() };
+        }
+      }
+      throw new Error("Could not load team creation form from CTFd.");
+    }
+
+    form?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      setError("");
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Creating team...";
+      try {
+        const page = await fetchCreateForm();
+        if (!page) return;
+        const doc = new DOMParser().parseFromString(page.html, "text/html");
+        const nonce = doc.querySelector('input[name="nonce"]')?.value;
+        if (!nonce) throw new Error("Could not initialize team creation session.");
+
+        const body = new URLSearchParams();
+        body.set("name", document.getElementById("team-name").value.trim());
+        body.set("password", document.getElementById("team-password").value);
+        body.set("nonce", nonce);
+
+        const res = await fetch(`${CTFD_BASE}${page.path}`, {
+          method: "POST",
+          credentials: "include",
+          redirect: "manual",
+          body,
+        });
+
+        if (res.type === "opaqueredirect" || (res.redirected && !res.url.includes(page.path))) {
+          window.location.replace("./team");
+          return;
+        }
+
+        const resHtml = await res.text();
+        const resDoc = new DOMParser().parseFromString(resHtml, "text/html");
+        const dangerAlerts = Array.from(resDoc.querySelectorAll(".alert-danger"));
+        const alerts = dangerAlerts.length
+          ? dangerAlerts
+          : Array.from(resDoc.querySelectorAll(".alert, [role='alert']"));
+        const msg = alerts.map((a) => a.textContent.trim()).filter(Boolean).join(" ");
+        throw new Error(msg || "Could not create team. Please try again.");
+      } catch (err) {
+        setError(err instanceof Error && err.message ? err.message : "Could not create team.");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Create team";
+      }
+    });
+
+    document.querySelectorAll("[data-logout-btn]").forEach((el) => {
+      el.addEventListener("click", async (e) => {
+        e.preventDefault();
+        try {
+          await fetch(`${CTFD_BASE}/logout`, { credentials: "include", redirect: "manual" });
+        } finally {
+          window.location.replace("https://ctf.idktheflag.sh/");
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
+
