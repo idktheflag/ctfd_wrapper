@@ -236,8 +236,44 @@
 
         const resHtml = await res.text();
         const resDoc = new DOMParser().parseFromString(resHtml, "text/html");
-        const alertText = resDoc.querySelector(".alert, .alert-danger, [role='alert']")?.textContent?.trim();
-        throw new Error(alertText || "Invalid username/email or password.");
+        const alertEl = resDoc.querySelector(".alert, .alert-danger, [role='alert']");
+        if (alertEl) {
+          errorEl.replaceChildren();
+          const appendNodes = (node) => {
+            for (const child of node.childNodes) {
+              if (child.nodeType === Node.TEXT_NODE) {
+                errorEl.appendChild(document.createTextNode(child.textContent));
+              } else if (child.nodeType === Node.ELEMENT_NODE) {
+                if (child.tagName === "BUTTON") continue;
+                if (child.tagName === "A") {
+                  const rawHref = child.getAttribute("href");
+                  const a = document.createElement("a");
+                  a.className = "form-link";
+                  a.textContent = child.textContent;
+                  if (rawHref) {
+                    try {
+                      a.href = new URL(rawHref, CTFD_BASE).href;
+                    } catch {
+                      a.href = `${CTFD_BASE}/confirm`;
+                    }
+                  }
+                  errorEl.appendChild(a);
+                } else {
+                  appendNodes(child);
+                  if (child.tagName === "P" || child.tagName === "DIV" || child.tagName === "BR") {
+                    errorEl.appendChild(document.createTextNode(" "));
+                  }
+                }
+              }
+            }
+          };
+          appendNodes(alertEl);
+          if (errorEl.textContent.trim()) {
+            errorEl.style.display = "block";
+            return;
+          }
+        }
+        throw new Error("Invalid username/email or password.");
       } catch (err) {
         setError(err instanceof Error && err.message ? err.message : "Login failed. Please try again.");
       } finally {
