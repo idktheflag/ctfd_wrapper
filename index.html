@@ -1,296 +1,309 @@
 <!doctype html>
 <html lang="en" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./branding/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0a0c" />
-    <meta name="description" content="idktheCTF — capture the flag competition" />
-    <title>idktheCTF</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <nav class="navbar">
-        <div class="container">
-          <div class="navbar-row">
-            <div class="navbar-left">
-              <a class="brand-link" href="./">
-                <img src="./branding/web-app-manifest-192x192.png" alt="" class="brand-logo" />
-                <span><span class="text-primary">idk</span>theCTF</span>
-              </a>
 
-              <div class="nav-links">
-                <a class="nav-link" href="https://idkthectf.ctfd.io/teams">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                    <circle cx="9" cy="7" r="4" />
-                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                  </svg>
-                  <span>Teams</span>
-                </a>
-                <a class="nav-link" href="#leaderboard">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-                    <path d="M4 22h16" />
-                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
-                  </svg>
-                  <span>Leaderboard</span>
-                </a>
-                <a class="nav-link" href="https://idkthectf.ctfd.io/challenges">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
-                    <line x1="4" x2="4" y1="22" y2="15" />
-                  </svg>
-                  <span>Challenges</span>
-                </a>
-              </div>
-            </div>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./branding/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="description" content="idktheCTF — capture the flag competition" />
+  <title>idktheCTF</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
 
-            <button
-              type="button"
-              class="menu-toggle"
-              aria-label="Toggle navigation menu"
-              aria-expanded="false"
-              aria-controls="mobile-nav"
-              id="menu-toggle-btn"
-            >
-              <svg id="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="4" x2="20" y1="12" y2="12" />
-                <line x1="4" x2="20" y1="6" y2="6" />
-                <line x1="4" x2="20" y1="18" y2="18" />
-              </svg>
-              <svg id="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-              </svg>
-            </button>
+<body>
+  <div class="page-shell">
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar-row">
+          <div class="navbar-left">
+            <a class="brand-link" href="./">
+              <img src="./branding/web-app-manifest-192x192.png" alt="" class="brand-logo" />
+              <span><span class="text-primary">idk</span>theCTF</span>
+            </a>
 
-            <div class="nav-actions">
-              <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/register">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M2 21a8 8 0 0 1 13.292-6" />
-                  <circle cx="10" cy="8" r="5" />
-                  <path d="M19 16v6" />
-                  <path d="M22 19h-6" />
+            <div class="nav-links">
+              <a class="nav-link" href="https://idkthectf.ctfd.io/teams">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                 </svg>
-                <span>Register</span>
+                <span>Teams</span>
               </a>
-              <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/login">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
-                  <polyline points="10 17 15 12 10 7" />
-                  <line x1="15" x2="3" y1="12" y2="12" />
+              <a class="nav-link" href="#leaderboard">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
                 </svg>
-                <span>Login</span>
+                <span>Leaderboard</span>
+              </a>
+              <a class="nav-link" href="https://idkthectf.ctfd.io/challenges">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+                  <line x1="4" x2="4" y1="22" y2="15" />
+                </svg>
+                <span>Challenges</span>
               </a>
             </div>
           </div>
 
-          <div class="mobile-menu" id="mobile-nav">
-            <a class="nav-link" href="https://idkthectf.ctfd.io/teams">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+            aria-controls="mobile-nav" id="menu-toggle-btn">
+            <svg id="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg id="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+
+          <div class="nav-actions">
+            <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/register">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 21a8 8 0 0 1 13.292-6" />
+                <circle cx="10" cy="8" r="5" />
+                <path d="M19 16v6" />
+                <path d="M22 19h-6" />
               </svg>
-              <span>Teams</span>
+              <span>Register</span>
             </a>
-            <a class="nav-link" href="#leaderboard">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-                <path d="M4 22h16" />
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/login">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                <polyline points="10 17 15 12 10 7" />
+                <line x1="15" x2="3" y1="12" y2="12" />
               </svg>
-              <span>Leaderboard</span>
+              <span>Login</span>
             </a>
-            <a class="nav-link" href="https://idkthectf.ctfd.io/challenges">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
-                <line x1="4" x2="4" y1="22" y2="15" />
-              </svg>
-              <span>Challenges</span>
-            </a>
-            <div class="mobile-actions">
-              <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/register">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M2 21a8 8 0 0 1 13.292-6" />
-                  <circle cx="10" cy="8" r="5" />
-                  <path d="M19 16v6" />
-                  <path d="M22 19h-6" />
-                </svg>
-                <span>Register</span>
-              </a>
-              <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/login">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
-                  <polyline points="10 17 15 12 10 7" />
-                  <line x1="15" x2="3" y1="12" y2="12" />
-                </svg>
-                <span>Login</span>
-              </a>
-            </div>
           </div>
         </div>
-      </nav>
 
-      <div class="container content-wrap">
-        <main class="home-main">
-          <section class="hero-card">
-            <p class="hero-phase">Capture the flag</p>
-            <h1 class="hero-title">idktheCTF</h1>
-            <p class="hero-desc">Find flags, solve challenges, and climb the team scoreboard.</p>
-            <p class="hero-schedule">
-              Starts: <span id="event-start">25/12/2026 20:00:00 EST</span>
-              <span class="schedule-sep">/</span>
-              Ends: <span id="event-end">27/12/2026 23:59:59 EST</span>
-            </p>
-            <div id="event-countdown"></div>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://idkthectf.ctfd.io/register">Register</a>
-              <a class="btn btn-outline" href="https://idkthectf.ctfd.io/login">Log in</a>
-            </div>
-          </section>
-
-          <section class="info-grid">
-            <div class="card" id="teams">
-              <div class="card-header">
-                <h3 class="card-title">Team competition</h3>
-              </div>
-              <div class="card-content">
-                <p class="card-text">
-                  Every competitor plays as part of a team. Create a team of one to play solo, or share your join code
-                  with teammates.
-                </p>
-                <a class="btn btn-outline card-btn" href="https://idkthectf.ctfd.io/teams">Explore teams</a>
-              </div>
-            </div>
-
-            <div class="card" id="leaderboard">
-              <div class="card-header">
-                <h3 class="card-title">Rules</h3>
-              </div>
-              <div class="card-content">
-                <ul class="rules-list">
-                  <li>Do not attack the competition infrastructure.</li>
-                  <li>Do not brute-force flags or share solutions.</li>
-                  <li>Follow the challenge scope and organizer instructions.</li>
-                </ul>
-                <a class="scoreboard-link" href="#leaderboard">View team scoreboard</a>
-              </div>
-            </div>
-          </section>
-        </main>
+        <div class="mobile-menu" id="mobile-nav">
+          <a class="nav-link" href="https://idkthectf.ctfd.io/teams">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span>Teams</span>
+          </a>
+          <a class="nav-link" href="#leaderboard">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
+            <span>Leaderboard</span>
+          </a>
+          <a class="nav-link" href="https://idkthectf.ctfd.io/challenges">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+              <line x1="4" x2="4" y1="22" y2="15" />
+            </svg>
+            <span>Challenges</span>
+          </a>
+          <div class="mobile-actions">
+            <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/register">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 21a8 8 0 0 1 13.292-6" />
+                <circle cx="10" cy="8" r="5" />
+                <path d="M19 16v6" />
+                <path d="M22 19h-6" />
+              </svg>
+              <span>Register</span>
+            </a>
+            <a class="btn btn-outline nav-btn" href="https://idkthectf.ctfd.io/login">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                <polyline points="10 17 15 12 10 7" />
+                <line x1="15" x2="3" y1="12" y2="12" />
+              </svg>
+              <span>Login</span>
+            </a>
+          </div>
+        </div>
       </div>
+    </nav>
 
-      <footer class="sponsors-banner">
-        <p class="sponsors-text">Massive thanks to our sponsors</p>
-        <div class="sponsors-logos">
-          <img src="./branding/xyz-logo-color.png" alt=".xyz" class="sponsor-logo" />
-          <img src="./branding/mattas_net_logo.svg" alt="mattas.net" class="sponsor-logo sponsor-logo-invert" />
-        </div>
-      </footer>
+    <div class="container content-wrap">
+      <main class="home-main">
+        <section class="hero-card">
+          <p class="hero-phase">Capture the flag</p>
+          <h1 class="hero-title">idktheCTF</h1>
+          <p class="hero-desc">Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up
+            the year!</p>
+          <p class="hero-schedule">
+            Starts: <span id="event-start">25/12/2026 20:00:00 EST</span>
+            <span class="schedule-sep">/</span>
+            Ends: <span id="event-end">27/12/2026 23:59:59 EST</span>
+          </p>
+          <div id="event-countdown"></div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://idkthectf.ctfd.io/register">Register</a>
+            <a class="btn btn-outline" href="https://idkthectf.ctfd.io/login">Log in</a>
+          </div>
+        </section>
+
+        <section class="info-grid">
+          <div class="card" id="teams">
+            <div class="card-header">
+              <h3 class="card-title">Important notice</h3>
+            </div>
+            <div class="card-content">
+              <p class="card-text">
+
+                We're hosting parts of our infra on CTFd, so don't be alarmed if the theme looks different on some
+                pages. Our only official domains are idktheflag.sh and idkthectf.ctfd.io. Don't forget to join our
+                Discord, there will
+                be Discord flags!
+              </p>
+              <a class="btn btn-outline card-btn" href="https://discord.gg/Z3qpEChkM">Discord HERE</a>
+            </div>
+          </div>
+
+          <div class="card" id="leaderboard">
+            <div class="card-header">
+              <h3 class="card-title">Rules</h3>
+            </div>
+            <div class="card-content">
+              <ul class="rules-list">
+                <li>No fully autonomous solves (slop).</li>
+                <li>No flag sharing.</li>
+                <li>No attacking infra (brute forcing flags counts).</li>
+                <li>One person per account, one account per person, one team per person.</li>
+              </ul>
+              <a class="scoreboard-link" href="#leaderboard">View team scoreboard</a>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
 
-    <script>
-      const toggleBtn = document.getElementById("menu-toggle-btn");
-      const mobileNav = document.getElementById("mobile-nav");
-      const iconOpen = document.getElementById("menu-icon-open");
-      const iconClose = document.getElementById("menu-icon-close");
-      if (toggleBtn && mobileNav && iconOpen && iconClose) {
-        toggleBtn.addEventListener("click", () => {
-          const isOpen = mobileNav.classList.toggle("is-open");
-          toggleBtn.setAttribute("aria-expanded", String(isOpen));
-          iconOpen.style.display = isOpen ? "none" : "block";
-          iconClose.style.display = isOpen ? "block" : "none";
-        });
+    <footer class="sponsors-banner">
+      <p class="sponsors-text">Massive thanks to our sponsors</p>
+      <div class="sponsors-logos">
+        <img src="./branding/xyz-logo-color.png" alt=".xyz" class="sponsor-logo" />
+        <img src="./branding/mattas_net_logo.svg" alt="mattas.net" class="sponsor-logo sponsor-logo-invert" />
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById("menu-toggle-btn");
+    const mobileNav = document.getElementById("mobile-nav");
+    const iconOpen = document.getElementById("menu-icon-open");
+    const iconClose = document.getElementById("menu-icon-close");
+    if (toggleBtn && mobileNav && iconOpen && iconClose) {
+      toggleBtn.addEventListener("click", () => {
+        const isOpen = mobileNav.classList.toggle("is-open");
+        toggleBtn.setAttribute("aria-expanded", String(isOpen));
+        iconOpen.style.display = isOpen ? "none" : "block";
+        iconClose.style.display = isOpen ? "block" : "none";
+      });
+    }
+
+    const startTime = Date.parse("2026-12-25T20:00:00-05:00");
+    const endTime = Date.parse("2026-12-27T23:59:59-05:00");
+    const startEl = document.getElementById("event-start");
+    const endEl = document.getElementById("event-end");
+    if (startEl) startEl.textContent = new Date(startTime).toLocaleString();
+    if (endEl) endEl.textContent = new Date(endTime).toLocaleString();
+
+    const countdownRoot = document.getElementById("event-countdown");
+    const prevValues = {};
+
+    function renderCountdown() {
+      if (!countdownRoot) return;
+      const now = Date.now();
+      const target = startTime > now ? startTime : endTime > now ? endTime : null;
+
+      if (target === null) {
+        countdownRoot.innerHTML = '<p class="countdown-ended" role="status">Event has ended</p>';
+        return;
       }
 
-      const startTime = Date.parse("2026-12-25T20:00:00-05:00");
-      const endTime = Date.parse("2026-12-27T23:59:59-05:00");
-      const startEl = document.getElementById("event-start");
-      const endEl = document.getElementById("event-end");
-      if (startEl) startEl.textContent = new Date(startTime).toLocaleString();
-      if (endEl) endEl.textContent = new Date(endTime).toLocaleString();
+      const totalSeconds = Math.max(0, Math.ceil((target - now) / 1000));
+      const units = [
+        { label: "Days", value: Math.floor(totalSeconds / 86400), pad: 1 },
+        { label: "Hours", value: Math.floor(totalSeconds / 3600) % 24, pad: 2 },
+        { label: "Minutes", value: Math.floor(totalSeconds / 60) % 60, pad: 2 },
+        { label: "Seconds", value: totalSeconds % 60, pad: 2 },
+      ];
 
-      const countdownRoot = document.getElementById("event-countdown");
-      const prevValues = {};
-
-      function renderCountdown() {
-        if (!countdownRoot) return;
-        const now = Date.now();
-        const target = startTime > now ? startTime : endTime > now ? endTime : null;
-
-        if (target === null) {
-          countdownRoot.innerHTML = '<p class="countdown-ended" role="status">Event has ended</p>';
-          return;
-        }
-
-        const totalSeconds = Math.max(0, Math.ceil((target - now) / 1000));
-        const units = [
-          { label: "Days", value: Math.floor(totalSeconds / 86400), pad: 1 },
-          { label: "Hours", value: Math.floor(totalSeconds / 3600) % 24, pad: 2 },
-          { label: "Minutes", value: Math.floor(totalSeconds / 60) % 60, pad: 2 },
-          { label: "Seconds", value: totalSeconds % 60, pad: 2 },
-        ];
-
-        const statusText = startTime > now ? "Starts in" : "Ends in";
-        let section = countdownRoot.querySelector(".countdown-section");
-        if (!section) {
-          countdownRoot.innerHTML = `
+      const statusText = startTime > now ? "Starts in" : "Ends in";
+      let section = countdownRoot.querySelector(".countdown-section");
+      if (!section) {
+        countdownRoot.innerHTML = `
             <section class="countdown-section" aria-label="Event countdown">
               <p class="countdown-label"></p>
               <div class="countdown-grid" role="timer" aria-live="off">
                 ${units
-                  .map(
-                    (u) => `
+            .map(
+              (u) => `
                   <div class="countdown-unit">
                     <span class="countdown-box" data-unit="${u.label}">
                       <span class="countdown-reel" aria-hidden="true"><span></span><span></span></span>
                     </span>
                     <span class="countdown-unit-name">${u.label}</span>
                   </div>`,
-                  )
-                  .join("")}
+            )
+            .join("")}
               </div>
             </section>`;
-          section = countdownRoot.querySelector(".countdown-section");
-        }
-
-        const labelEl = section.querySelector(".countdown-label");
-        if (labelEl) labelEl.textContent = statusText;
-
-        for (const u of units) {
-          const display = String(u.value).padStart(u.pad, "0");
-          const oldDisplay = prevValues[u.label] ?? display;
-          const box = section.querySelector(`[data-unit="${u.label}"]`);
-          const reel = box && box.querySelector(".countdown-reel");
-          if (!box || !reel) continue;
-          box.setAttribute("aria-label", `${u.value} ${u.label.toLowerCase()}`);
-
-          if (prevValues[u.label] !== display) {
-            const spans = reel.querySelectorAll("span");
-            spans[0].textContent = display;
-            spans[1].textContent = oldDisplay;
-            reel.classList.remove("is-rolling");
-            void reel.offsetWidth;
-            reel.classList.add("is-rolling");
-            prevValues[u.label] = display;
-          }
-        }
+        section = countdownRoot.querySelector(".countdown-section");
       }
 
-      renderCountdown();
-      window.setInterval(renderCountdown, 1000);
-    </script>
-  </body>
-</html>
+      const labelEl = section.querySelector(".countdown-label");
+      if (labelEl) labelEl.textContent = statusText;
 
+      for (const u of units) {
+        const display = String(u.value).padStart(u.pad, "0");
+        const oldDisplay = prevValues[u.label] ?? display;
+        const box = section.querySelector(`[data-unit="${u.label}"]`);
+        const reel = box && box.querySelector(".countdown-reel");
+        if (!box || !reel) continue;
+        box.setAttribute("aria-label", `${u.value} ${u.label.toLowerCase()}`);
+
+        if (prevValues[u.label] !== display) {
+          const spans = reel.querySelectorAll("span");
+          spans[0].textContent = display;
+          spans[1].textContent = oldDisplay;
+          reel.classList.remove("is-rolling");
+          void reel.offsetWidth;
+          reel.classList.add("is-rolling");
+          prevValues[u.label] = display;
+        }
+      }
+    }
+
+    renderCountdown();
+    window.setInterval(renderCountdown, 1000);
+  </script>
+</body>
+
+</html>
