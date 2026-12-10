@@ -181,6 +181,17 @@
     const errorEl = document.getElementById("login-error");
     const submitBtn = document.getElementById("login-submit");
 
+    (async function redirectIfLoggedIn() {
+      try {
+        const res = await fetch(`${CTFD_BASE}/login`, { credentials: "include", redirect: "manual" });
+        if (res.type === "opaqueredirect" || (res.ok && !res.url.includes("/login"))) {
+          window.location.replace("./challenges.html");
+        }
+      } catch {
+        // Ignore if auth check fails
+      }
+    })();
+
     function setError(msg) {
       if (!errorEl) return;
       errorEl.textContent = msg;
