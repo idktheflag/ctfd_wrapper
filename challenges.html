@@ -279,6 +279,17 @@
     }
 
     loadChallenges();
+
+    document.querySelectorAll("[data-logout-btn]").forEach((el) => {
+      el.addEventListener("click", async (e) => {
+        e.preventDefault();
+        try {
+          await fetch(`${CTFD_BASE}/logout`, { credentials: "include", redirect: "manual" });
+        } finally {
+          window.location.replace("https://ctf.idktheflag.sh/");
+        }
+      });
+    });
   </script>
 </body>
 
